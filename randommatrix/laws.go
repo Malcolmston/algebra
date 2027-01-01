@@ -102,10 +102,12 @@ func MarchenkoPasturDensity(x, c, sigma2 float64) float64 {
 		return math.NaN()
 	}
 	lo, hi := MarchenkoPasturSupport(c, sigma2)
-	if x < lo || x > hi || x == 0 {
+	if x <= lo || x >= hi {
 		return 0
 	}
-	return math.Sqrt((hi-x)*(x-lo)) / (2 * math.Pi * sigma2 * c * x)
+	// Clamp small negative round-off at the support edges, which may be
+	// introduced by fused floating-point operations.
+	return math.Sqrt(math.Max(0, (hi-x)*(x-lo))) / (2 * math.Pi * sigma2 * c * x)
 }
 
 // MarchenkoPasturHasAtom reports whether the Marchenko-Pastur law with aspect
@@ -125,27 +127,36 @@ func MarchenkoPasturAtomMass(c float64) float64 {
 // Marchenko-Pastur law with aspect ratio c and variance sigma2 at x, including
 // the atom at zero when c > 1. The continuous part is integrated numerically.
 func MarchenkoPasturCDF(x, c, sigma2 float64) float64 {
-	atom := MarchenkoPasturAtomMass(c)
-	lo, hi := MarchenkoPasturSupport(c, sigma2)
+	if c <= 0 || sigma2 <= 0 || math.IsNaN(c) || math.IsNaN(sigma2) || math.IsNaN(x) {
+		return math.NaN()
+	}
 	if x < 0 {
 		return 0
 	}
-	acc := atom
+	atom := MarchenkoPasturAtomMass(c)
+	lo, hi := MarchenkoPasturSupport(c, sigma2)
+	if x >= hi {
+		return 1
+	}
 	if x <= lo {
-		return acc
+		return atom
 	}
-	upper := x
-	if upper > hi {
-		upper = hi
+
+	// Substitute t = lo + (hi-lo)*sin(theta)^2. This removes the
+	// square-root endpoint singularities, including the integrable
+	// singularity at lo=0 when c=1.
+	width := hi - lo
+	upper := math.Asin(math.Sqrt((x - lo) / width))
+	f := func(theta float64) float64 {
+		sin, cos := math.Sincos(theta)
+		if lo == 0 {
+			return width * cos * cos / (math.Pi * sigma2 * c)
+		}
+		t := lo + width*sin*sin
+		return width * width * sin * sin * cos * cos / (math.Pi * sigma2 * c * t)
 	}
-	// Composite Simpson integration of the continuous density on [lo, upper].
 	const steps = 2000
-	f := func(t float64) float64 { return MarchenkoPasturDensity(t, c, sigma2) }
-	acc += simpson(f, lo, upper, steps)
-	if acc > 1 {
-		acc = 1
-	}
-	return acc
+	return math.Min(1, atom+simpson(f, 0, upper, steps))
 }
 
 // MarchenkoPasturMoment returns the k-th moment of the Marchenko-Pastur law
