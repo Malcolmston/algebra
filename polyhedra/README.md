@@ -1,6 +1,6 @@
 # polyhedra — provides tools for three-dimensional convex geometry with a focus on polyhedra
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/polyhedra.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/polyhedra)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/polyhedra.svg)](https://pkg.go.dev/goported.com/algebra/polyhedra)
 
 Package polyhedra provides tools for three-dimensional convex geometry with a
 focus on polyhedra: the five Platonic solids, the thirteen Archimedean solids,
@@ -19,11 +19,11 @@ can materialise them as `Polyhedron` meshes with exact vertex coordinates.
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/polyhedra"
+import "goported.com/algebra/polyhedra"
 ```
 
 ## Exported surface
@@ -265,10 +265,10 @@ import "github.com/malcolmston/algebra/polyhedra"
 `ErrDegenerate`, `ErrEmptyMesh`, `ErrNotEnoughPoints`, `Phi`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/polyhedra).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/polyhedra).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

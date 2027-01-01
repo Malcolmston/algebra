@@ -1,6 +1,6 @@
 # complexanalysis — provides numerical tools for complex analysis using only the Go standard library
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/complexanalysis.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/complexanalysis)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/complexanalysis.svg)](https://pkg.go.dev/goported.com/algebra/complexanalysis)
 
 Package complexanalysis provides numerical tools for complex analysis using
 only the Go standard library.
@@ -26,11 +26,11 @@ laurent.go): `LaurentCoefficient`, `TaylorCoefficient`, `PowerSeriesEval` and
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/complexanalysis"
+import "goported.com/algebra/complexanalysis"
 ```
 
 ## Usage
@@ -155,10 +155,10 @@ f := cmplx.Exp
 </details>
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/complexanalysis).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/complexanalysis).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

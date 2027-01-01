@@ -6,7 +6,7 @@ import (
 	"math/cmplx"
 	"testing"
 
-	ant "github.com/malcolmston/algebra/analyticnt"
+	ant "goported.com/algebra/analyticnt"
 )
 
 // approx reports whether got and want agree within an absolute tolerance tol,

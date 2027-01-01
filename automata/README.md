@@ -1,6 +1,6 @@
 # automata — implements finite automata, regular expressions and related machines of formal-language
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/automata.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/automata)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/automata.svg)](https://pkg.go.dev/goported.com/algebra/automata)
 
 Package automata implements finite automata, regular expressions and related
 machines of formal-language theory in pure Go using only the standard library.
@@ -14,11 +14,11 @@ emptiness/finiteness/universality decisions.
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/automata"
+import "goported.com/algebra/automata"
 ```
 
 ## Exported surface
@@ -368,10 +368,10 @@ import "github.com/malcolmston/algebra/automata"
 </details>
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/automata).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/automata).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

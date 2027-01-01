@@ -1,6 +1,6 @@
 # settheory — implements finite set theory, binary relations
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/settheory.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/settheory)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/settheory.svg)](https://pkg.go.dev/goported.com/algebra/settheory)
 
 Package settheory implements finite set theory, binary relations, order theory
 and lattices over integer and string domains, built entirely on the Go
@@ -13,11 +13,11 @@ sorted slices from every accessor, and no third-party dependency is required.
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/settheory"
+import "goported.com/algebra/settheory"
 ```
 
 ## Exported surface
@@ -187,10 +187,10 @@ import "github.com/malcolmston/algebra/settheory"
 </details>
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/settheory).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/settheory).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

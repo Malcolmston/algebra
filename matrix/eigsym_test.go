@@ -5,7 +5,7 @@ import (
 	"math"
 	"testing"
 
-	"github.com/malcolmston/algebra"
+	"goported.com/algebra"
 )
 
 // eigTol is the absolute tolerance for numeric eigenvalue comparisons.

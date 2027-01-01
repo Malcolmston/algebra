@@ -1,6 +1,6 @@
 # exterioralgebra — implements the exterior (Grassmann) algebra Λ(Rⁿ) together with the calculus
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/exterioralgebra.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/exterioralgebra)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/exterioralgebra.svg)](https://pkg.go.dev/goported.com/algebra/exterioralgebra)
 
 Package exterioralgebra implements the exterior (Grassmann) algebra Λ(Rⁿ)
 together with the calculus of differential forms on Rⁿ.
@@ -16,11 +16,11 @@ stored sparsely, so only the nonzero terms occupy memory.
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/exterioralgebra"
+import "goported.com/algebra/exterioralgebra"
 ```
 
 ## Usage
@@ -239,10 +239,10 @@ e0 := ea.Basis1(3, 0)
 `ErrDim`, `ErrGrade`, `ErrIndex`, `ErrMap`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/exterioralgebra).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/exterioralgebra).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

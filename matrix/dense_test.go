@@ -5,7 +5,7 @@ import (
 	"math"
 	"testing"
 
-	"github.com/malcolmston/algebra"
+	"goported.com/algebra"
 )
 
 // denseFromRows builds a Dense from a rectangular literal for test setup.

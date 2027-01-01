@@ -1,6 +1,6 @@
 # metaheuristics — self-contained collection of metaheuristic global optimizers over continuous (R^n)
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/metaheuristics.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/metaheuristics)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/metaheuristics.svg)](https://pkg.go.dev/goported.com/algebra/metaheuristics)
 
 Package metaheuristics implements a self-contained collection of metaheuristic
 global optimizers over continuous (R^n) and combinatorial search spaces,
@@ -19,11 +19,11 @@ Hill climbing with random restarts.
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/metaheuristics"
+import "goported.com/algebra/metaheuristics"
 ```
 
 ## Exported surface
@@ -374,10 +374,10 @@ import "github.com/malcolmston/algebra/metaheuristics"
 `ErrDimMismatch`, `ErrEmptyBounds`, `ErrInvalidConfig`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/metaheuristics).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/metaheuristics).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

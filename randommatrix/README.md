@@ -1,6 +1,6 @@
 # randommatrix — implements the core objects of random matrix theory (RMT) using only the Go standard
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/randommatrix.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/randommatrix)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/randommatrix.svg)](https://pkg.go.dev/goported.com/algebra/randommatrix)
 
 Package randommatrix implements the core objects of random matrix theory (RMT)
 using only the Go standard library.
@@ -14,11 +14,11 @@ ensembles together with the analytic machinery used to describe their spectra.
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/randommatrix"
+import "goported.com/algebra/randommatrix"
 ```
 
 ## Exported surface
@@ -247,10 +247,10 @@ import "github.com/malcolmston/algebra/randommatrix"
 `ErrDimensionMismatch`, `ErrNotSquare`, `ErrNotSymmetric`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/randommatrix).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/randommatrix).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

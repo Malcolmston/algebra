@@ -1,6 +1,6 @@
 # timeseries — self-contained, dependency-free time-series analysis toolkit written entirely
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/timeseries.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/timeseries)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/timeseries.svg)](https://pkg.go.dev/goported.com/algebra/timeseries)
 
 Package timeseries is a self-contained, dependency-free time-series analysis
 toolkit written entirely with the Go standard library (only math, math/cmplx,
@@ -12,11 +12,11 @@ The package covers the classical time-series workflow end to end.
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/timeseries"
+import "goported.com/algebra/timeseries"
 ```
 
 ## Exported surface
@@ -276,10 +276,10 @@ import "github.com/malcolmston/algebra/timeseries"
 </details>
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/timeseries).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/timeseries).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

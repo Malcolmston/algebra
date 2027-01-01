@@ -1,6 +1,6 @@
 # interval — implements rigorous interval arithmetic over IEEE-754 double precision using outward
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/interval.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/interval)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/interval.svg)](https://pkg.go.dev/goported.com/algebra/interval)
 
 Package interval implements rigorous interval arithmetic over IEEE-754 double
 precision using outward directed rounding.
@@ -15,11 +15,11 @@ a heuristic estimate.
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/interval"
+import "goported.com/algebra/interval"
 ```
 
 ## Usage
@@ -145,10 +145,10 @@ fmt.Println(interval.New(1, 5).Intersect(interval.New(3, 9)))
 `ErrDimension`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/interval).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/interval).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

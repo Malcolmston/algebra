@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"math"
 
-	"github.com/malcolmston/algebra"
+	"goported.com/algebra"
 )
 
 // ErrNotPositiveDefinite reports that a matrix passed to [Matrix.Cholesky] is

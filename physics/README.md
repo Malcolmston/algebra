@@ -1,6 +1,6 @@
 # physics — "science math" layer of the algebra module
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/physics.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/physics)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/physics.svg)](https://pkg.go.dev/goported.com/algebra/physics)
 
 Package physics is the "science math" layer of the algebra module: a
 standard-library-only collection of physical constants, unit conversions and
@@ -15,11 +15,11 @@ a `Constant` record — this powers generated documentation.
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/physics"
+import "goported.com/algebra/physics"
 ```
 
 ## Usage
@@ -252,10 +252,10 @@ Speed of light = 2.99792458e+08 m/s
 `DimLength`, `DimMass`, `DimTime`, `DimCurrent`, `DimTemperature`, `DimAmount`, `DimLuminosity`, `DimVelocity`, `DimAccel`, `DimForce`, `DimEnergy`, `DimPower`, `DimPressure`, `DimCharge`, `DimVoltage`, `CoulombConstant`, `ErrCenterOfMass`, `ReducedPlanck`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/physics).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/physics).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

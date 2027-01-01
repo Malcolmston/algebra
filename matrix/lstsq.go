@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"math"
 
-	"github.com/malcolmston/algebra"
+	"goported.com/algebra"
 )
 
 // LeastSquares solves the m×n linear system A·x = b in the least-squares sense

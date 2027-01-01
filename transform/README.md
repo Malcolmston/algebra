@@ -1,6 +1,6 @@
 # transform — implements integral and discrete signal transforms in pure Go using only the standard
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/transform.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/transform)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/transform.svg)](https://pkg.go.dev/goported.com/algebra/transform)
 
 Package transform implements integral and discrete signal transforms in pure
 Go using only the standard library.
@@ -12,11 +12,11 @@ self-contained implementations of each.
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/transform"
+import "goported.com/algebra/transform"
 ```
 
 ## Exported surface
@@ -110,10 +110,10 @@ import "github.com/malcolmston/algebra/transform"
 </details>
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/transform).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/transform).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

@@ -1,6 +1,6 @@
 # splines — implements splines and parametric curves using nothing but the Go standard library
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/splines.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/splines)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/splines.svg)](https://pkg.go.dev/goported.com/algebra/splines)
 
 Package splines implements splines and parametric curves using nothing but the
 Go standard library.
@@ -19,11 +19,11 @@ Tensor-product Bezier and B-spline surface evaluation.
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/splines"
+import "goported.com/algebra/splines"
 ```
 
 ## Exported surface
@@ -294,10 +294,10 @@ import "github.com/malcolmston/algebra/splines"
 `ErrTooFewPoints`, `ErrLenMismatch`, `ErrNotIncreasing`, `ErrDim`, `ErrDegree`, `ErrKnots`, `ErrWeights`, `ErrParam`, `ErrEmpty`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/splines).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/splines).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

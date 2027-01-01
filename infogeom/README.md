@@ -1,6 +1,6 @@
 # infogeom — implements tools from information geometry
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/infogeom.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/infogeom)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/infogeom.svg)](https://pkg.go.dev/goported.com/algebra/infogeom)
 
 Package infogeom implements tools from information geometry, the study of
 probability distributions as points on differentiable (statistical) manifolds
@@ -15,11 +15,11 @@ Amari alpha-divergence family;
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/infogeom"
+import "goported.com/algebra/infogeom"
 ```
 
 ## Exported surface
@@ -268,10 +268,10 @@ import "github.com/malcolmston/algebra/infogeom"
 `ErrDim`, `ErrNotProb`, `ErrDomain`, `ErrSingular`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/infogeom).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/infogeom).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

@@ -1,6 +1,6 @@
 # quasirandom — implements low-discrepancy (quasi-random) sequences and the numerical machinery
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/quasirandom.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/quasirandom)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/quasirandom.svg)](https://pkg.go.dev/goported.com/algebra/quasirandom)
 
 Package quasirandom implements low-discrepancy (quasi-random) sequences and
 the numerical machinery that surrounds them.
@@ -18,11 +18,11 @@ convergence.
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/quasirandom"
+import "goported.com/algebra/quasirandom"
 ```
 
 ## Usage
@@ -226,10 +226,10 @@ for _, tc := range []struct {
 `ErrBadBase`, `ErrDimension`, `ErrEmptyPointSet`, `ErrNonPositive`, `ErrOutOfUnitCube`, `ErrRaggedPointSet`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/quasirandom).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/quasirandom).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

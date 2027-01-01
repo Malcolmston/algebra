@@ -1,6 +1,6 @@
 # infotheory — implements classical information theory: entropy measures, divergences
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/infotheory.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/infotheory)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/infotheory.svg)](https://pkg.go.dev/goported.com/algebra/infotheory)
 
 Package infotheory implements classical information theory: entropy measures,
 divergences, discrete channel models and error-control codes.
@@ -16,11 +16,11 @@ NatsToBits convert between the two.
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/infotheory"
+import "goported.com/algebra/infotheory"
 ```
 
 ## Exported surface
@@ -156,10 +156,10 @@ import "github.com/malcolmston/algebra/infotheory"
 `ErrChannelRow`, `ErrChannelShape`, `ErrHamming`, `ErrHuffman`, `ErrNotNormalizable`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/infotheory).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/infotheory).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

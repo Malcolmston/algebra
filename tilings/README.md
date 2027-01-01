@@ -1,6 +1,6 @@
 # tilings — provides tools for planar symmetry and tilings
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/tilings.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/tilings)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/tilings.svg)](https://pkg.go.dev/goported.com/algebra/tilings)
 
 Package tilings provides tools for planar symmetry and tilings: the 17
 wallpaper groups and 7 frieze groups (their generators, point groups and
@@ -22,11 +22,11 @@ and dihedral groups `DihedralGroup` used as planar point groups.
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/tilings"
+import "goported.com/algebra/tilings"
 ```
 
 ## Exported surface
@@ -375,10 +375,10 @@ import "github.com/malcolmston/algebra/tilings"
 `ErrInvalidOrbifold`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/tilings).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/tilings).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

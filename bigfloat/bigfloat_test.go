@@ -7,7 +7,7 @@ import (
 	"math/big"
 	"testing"
 
-	bf "github.com/malcolmston/algebra/bigfloat"
+	bf "goported.com/algebra/bigfloat"
 )
 
 const testPrec = 160

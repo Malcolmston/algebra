@@ -5,7 +5,7 @@ import (
 	"math"
 	"testing"
 
-	"github.com/malcolmston/algebra"
+	"goported.com/algebra"
 )
 
 // matrixFloatAt evaluates entry (i,j) of m to a float64, failing the test on

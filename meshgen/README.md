@@ -1,6 +1,6 @@
 # meshgen — implements two- and three-dimensional mesh generation and iso-contouring using only
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/meshgen.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/meshgen)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/meshgen.svg)](https://pkg.go.dev/goported.com/algebra/meshgen)
 
 Package meshgen implements two- and three-dimensional mesh generation and
 iso-contouring using only the Go standard library.
@@ -12,11 +12,11 @@ coordinates are float64.
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/meshgen"
+import "goported.com/algebra/meshgen"
 ```
 
 ## Exported surface
@@ -375,10 +375,10 @@ import "github.com/malcolmston/algebra/meshgen"
 `ContourError`, `ErrCollinear`, `ErrConstraintFailed`, `ErrDegenerate`, `ErrNotEnoughPoints`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/meshgen).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/meshgen).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

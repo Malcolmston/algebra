@@ -4,7 +4,7 @@ import (
 	"image/color"
 	"math"
 
-	"github.com/malcolmston/algebra"
+	"goported.com/algebra"
 )
 
 // Default figure geometry, in pixels.

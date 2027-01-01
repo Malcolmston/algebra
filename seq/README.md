@@ -1,6 +1,6 @@
 # seq — implements classical integer sequences and figurate numbers
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/seq.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/seq)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/seq.svg)](https://pkg.go.dev/goported.com/algebra/seq)
 
 Package seq implements classical integer sequences and figurate numbers.
 
@@ -13,11 +13,11 @@ the Zeckendorf representation.
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/seq"
+import "goported.com/algebra/seq"
 ```
 
 ## Exported surface
@@ -93,10 +93,10 @@ import "github.com/malcolmston/algebra/seq"
 | `func Zeckendorf(n uint64) []uint64` | Zeckendorf returns the Zeckendorf representation of n: the unique set of non-consecutive Fibonacci numbers (each ≥ 1, drawn from 1, 2, 3, 5, 8,… |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/seq).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/seq).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

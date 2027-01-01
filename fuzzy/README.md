@@ -1,6 +1,6 @@
 # fuzzy — implements fuzzy logic and fuzzy set theory using only the Go standard library
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/fuzzy.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/fuzzy)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/fuzzy.svg)](https://pkg.go.dev/goported.com/algebra/fuzzy)
 
 Package fuzzy implements fuzzy logic and fuzzy set theory using only the Go
 standard library.
@@ -19,11 +19,11 @@ maxima and weighted average).
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/fuzzy"
+import "goported.com/algebra/fuzzy"
 ```
 
 ## Exported surface
@@ -310,10 +310,10 @@ import "github.com/malcolmston/algebra/fuzzy"
 `ErrComposeShape`, `ErrDomainMismatch`, `ErrEmptySet`, `ErrLengthMismatch`, `ErrNoArea`, `ErrNoInput`, `ErrNoRules`, `ErrRelationShape`, `ErrUnknownTerm`, `ErrUnknownVariable`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/fuzzy).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/fuzzy).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

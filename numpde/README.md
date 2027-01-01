@@ -1,6 +1,6 @@
 # numpde — provides finite-difference solvers and supporting utilities for numerically
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/numpde.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/numpde)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/numpde.svg)](https://pkg.go.dev/goported.com/algebra/numpde)
 
 Package numpde provides finite-difference solvers and supporting utilities for
 numerically approximating solutions to partial differential equations (PDEs)
@@ -20,11 +20,11 @@ second-order Lax-Wendroff schemes, all using periodic boundary conditions.
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/numpde"
+import "goported.com/algebra/numpde"
 ```
 
 ## Usage
@@ -193,10 +193,10 @@ fmt.Printf("%.2f\n", numpde.Advection1DCourant(2, 0.1, 0.04))
 </details>
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/numpde).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/numpde).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

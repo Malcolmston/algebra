@@ -4,7 +4,7 @@ import (
 	"errors"
 	"strings"
 
-	"github.com/malcolmston/algebra"
+	"goported.com/algebra"
 )
 
 // Sentinel errors returned by the package.

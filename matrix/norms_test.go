@@ -5,7 +5,7 @@ import (
 	"math"
 	"testing"
 
-	"github.com/malcolmston/algebra"
+	"goported.com/algebra"
 )
 
 func TestNormFro(t *testing.T) {

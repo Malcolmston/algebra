@@ -1,6 +1,6 @@
 # modelchecking — implements temporal-logic model checking over finite Kripke structures in pure Go using
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/modelchecking.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/modelchecking)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/modelchecking.svg)](https://pkg.go.dev/goported.com/algebra/modelchecking)
 
 Package modelchecking implements temporal-logic model checking over finite
 Kripke structures in pure Go using only the standard library.
@@ -12,11 +12,11 @@ that drive the symbolic fixpoint computations.
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/modelchecking"
+import "goported.com/algebra/modelchecking"
 ```
 
 ## Exported surface
@@ -341,10 +341,10 @@ import "github.com/malcolmston/algebra/modelchecking"
 `ErrState`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/modelchecking).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/modelchecking).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

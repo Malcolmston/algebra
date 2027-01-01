@@ -1,6 +1,6 @@
 # markov — provides tools for finite-state Markov chains, hidden Markov models (HMMs)
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/markov.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/markov)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/markov.svg)](https://pkg.go.dev/goported.com/algebra/markov)
 
 Package markov provides tools for finite-state Markov chains, hidden Markov
 models (HMMs), and Markov-chain Monte Carlo (MCMC) using only the Go standard
@@ -20,11 +20,11 @@ time-reversed chain.
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/markov"
+import "goported.com/algebra/markov"
 ```
 
 ## Exported surface
@@ -268,10 +268,10 @@ import "github.com/malcolmston/algebra/markov"
 `ErrNotSquare`, `ErrDimMismatch`, `ErrSingular`, `ErrEmpty`, `ErrNotStochastic`, `ErrNoConvergence`, `ErrNotAbsorbing`, `ErrNotErgodic`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/markov).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/markov).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

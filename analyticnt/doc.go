@@ -1,7 +1,7 @@
 // Package analyticnt is a self-contained analytic number theory toolkit built
 // entirely on the Go standard library.
 //
-// It is a sibling subpackage of github.com/malcolmston/algebra but does not
+// It is a sibling subpackage of goported.com/algebra but does not
 // depend on it. Everything here is implemented directly on machine floats,
 // integers, and math/big / math/cmplx values.
 //

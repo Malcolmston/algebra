@@ -1,23 +1,23 @@
 # padic — self-contained toolkit for p-adic numbers and p-adic arithmetic
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/padic.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/padic)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/padic.svg)](https://pkg.go.dev/goported.com/algebra/padic)
 
 Package padic is a self-contained toolkit for p-adic numbers and p-adic
 arithmetic, built entirely on the Go standard library (math, math/big,
 math/rand, sort, errors, fmt, strings).
 
-It is a sibling subpackage of github.com/malcolmston/algebra but does not
+It is a sibling subpackage of goported.com/algebra but does not
 depend on it. Every value is expressed in terms of the type `Padic`, a p-adic
 number carried to a finite, tracked precision.
 
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/padic"
+import "goported.com/algebra/padic"
 ```
 
 ## Exported surface
@@ -203,10 +203,10 @@ import "github.com/malcolmston/algebra/padic"
 `ErrNotPrime`, `ErrZeroDivision`, `ErrNotInvertible`, `ErrPrimeMismatch`, `ErrNoRoot`, `ErrDomain`, `ErrPrecision`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/padic).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/padic).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

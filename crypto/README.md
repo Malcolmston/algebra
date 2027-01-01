@@ -1,6 +1,6 @@
 # crypto — implements the mathematical primitives that underpin classical public-key cryptography
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/crypto.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/crypto)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/crypto.svg)](https://pkg.go.dev/goported.com/algebra/crypto)
 
 Package crypto implements the mathematical primitives that underpin classical
 public-key cryptography, built exclusively on top of math/big.Int and the Go
@@ -16,11 +16,11 @@ tested against closed-form values and reused for teaching.
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/crypto"
+import "goported.com/algebra/crypto"
 ```
 
 ## Usage
@@ -179,10 +179,10 @@ x, err := crypto.DiscreteLog(big.NewInt(3), big.NewInt(13), big.NewInt(17))
 `ErrNoDiscreteLog`, `ErrNotInvertible`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/crypto).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/crypto).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

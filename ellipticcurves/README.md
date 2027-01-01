@@ -1,6 +1,6 @@
 # ellipticcurves — implements the arithmetic and number theory of elliptic curves in short Weierstrass
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/ellipticcurves.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/ellipticcurves)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/ellipticcurves.svg)](https://pkg.go.dev/goported.com/algebra/ellipticcurves)
 
 Package ellipticcurves implements the arithmetic and number theory of elliptic
 curves in short Weierstrass form y^2 = x^3 + A*x + B, both over a prime finite
@@ -18,11 +18,11 @@ Weil pairing.
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/ellipticcurves"
+import "goported.com/algebra/ellipticcurves"
 ```
 
 ## Usage
@@ -254,10 +254,10 @@ ellipticcurves: inconsistent CRT system
 `ErrNotPrime`, `ErrNoSquareRoot`, `ErrNotInvertible`, `ErrZeroModulus`, `ErrAmbiguousOrder`, `ErrBadReduction`, `ErrCRTInconsistent`, `ErrDivisionPolyAtTwoTorsion`, `ErrNonIntegralCurve`, `ErrOrderNotFound`, `ErrPairingDegenerate`, `ErrPairingInput`, `ErrPointNotOnCurve`, `ErrPointNotOnCurveQ`, `ErrSingularCurve`, `ErrSingularCurveQ`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/ellipticcurves).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/ellipticcurves).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

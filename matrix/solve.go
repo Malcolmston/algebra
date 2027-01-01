@@ -1,6 +1,6 @@
 package matrix
 
-import "github.com/malcolmston/algebra"
+import "goported.com/algebra"
 
 // Solve returns the unique solution x of the linear system a·x = b, where a is
 // an m×n coefficient matrix and b is a length-m vector.

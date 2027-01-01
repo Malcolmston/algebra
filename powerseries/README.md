@@ -1,6 +1,6 @@
 # powerseries — implements truncated formal power series over float64 coefficients together
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/powerseries.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/powerseries)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/powerseries.svg)](https://pkg.go.dev/goported.com/algebra/powerseries)
 
 Package powerseries implements truncated formal power series over float64
 coefficients together with the classical generating-function toolkit.
@@ -11,11 +11,11 @@ interpreted as the polynomial
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/powerseries"
+import "goported.com/algebra/powerseries"
 ```
 
 ## Usage
@@ -135,10 +135,10 @@ phi := powerseries.New(1, 2, 1, 0, 0, 0, 0)
 </details>
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/powerseries).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/powerseries).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

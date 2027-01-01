@@ -1,6 +1,6 @@
 # contfrac — self-contained toolkit for continued fractions and Diophantine approximation
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/contfrac.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/contfrac)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/contfrac.svg)](https://pkg.go.dev/goported.com/algebra/contfrac)
 
 Package contfrac is a self-contained toolkit for continued fractions and
 Diophantine approximation, built entirely on the Go standard library (math,
@@ -18,11 +18,11 @@ another, realising the classical theorem of Lagrange.
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/contfrac"
+import "goported.com/algebra/contfrac"
 ```
 
 ## Usage
@@ -230,10 +230,10 @@ p, q := contfrac.BestApproximation(3.141592653589793, 113)
 `ErrZeroDenominator`, `ErrPerfectSquare`, `ErrNonPositive`, `ErrNotProper`, `ErrOverflow`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/contfrac).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/contfrac).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

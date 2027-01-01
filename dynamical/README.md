@@ -1,6 +1,6 @@
 # dynamical — provides primitives for the study of discrete and continuous dynamical systems
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/dynamical.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/dynamical)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/dynamical.svg)](https://pkg.go.dev/goported.com/algebra/dynamical)
 
 Package dynamical provides primitives for the study of discrete and continuous
 dynamical systems, implemented with the Go standard library only.
@@ -25,11 +25,11 @@ scheme, with the Lorenz and Rossler systems provided as concrete examples.
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/dynamical"
+import "goported.com/algebra/dynamical"
 ```
 
 ## Usage
@@ -219,10 +219,10 @@ rot := dynamical.CircleRotation(0.3)
 </details>
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/dynamical).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/dynamical).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

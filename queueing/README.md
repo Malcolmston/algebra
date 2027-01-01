@@ -1,6 +1,6 @@
 # queueing — provides queueing-theory models and formulas built entirely on the Go standard library
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/queueing.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/queueing)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/queueing.svg)](https://pkg.go.dev/goported.com/algebra/queueing)
 
 Package queueing provides queueing-theory models and formulas built entirely
 on the Go standard library.
@@ -11,11 +11,11 @@ together with several non-Markovian and network extensions.
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/queueing"
+import "goported.com/algebra/queueing"
 ```
 
 ## Usage
@@ -351,10 +351,10 @@ mean = 0.733333
 `ErrNonPositiveRate`, `ErrServers`, `ErrCapacity`, `ErrUnstable`, `ErrDimension`, `ErrNegative`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/queueing).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/queueing).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

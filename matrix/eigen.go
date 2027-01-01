@@ -5,7 +5,7 @@ import (
 	"math/big"
 	"sort"
 
-	"github.com/malcolmston/algebra"
+	"goported.com/algebra"
 )
 
 // Lambda is the symbol used as the eigenvalue variable in [Matrix.CharPoly].

@@ -1,6 +1,6 @@
 # quadrature — implements numerical integration ("quadrature") in pure Go using only the standard
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/quadrature.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/quadrature)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/quadrature.svg)](https://pkg.go.dev/goported.com/algebra/quadrature)
 
 Package quadrature implements numerical integration ("quadrature") in pure Go
 using only the standard library.
@@ -17,11 +17,11 @@ and an embedded Gauss-Kronrod pair for error estimation.
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/quadrature"
+import "goported.com/algebra/quadrature"
 ```
 
 ## Exported surface
@@ -234,10 +234,10 @@ import "github.com/malcolmston/algebra/quadrature"
 `ErrNonPositiveN`, `ErrBadParameter`, `ErrDimMismatch`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/quadrature).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/quadrature).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

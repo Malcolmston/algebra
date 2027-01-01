@@ -1,6 +1,6 @@
 # probability — provides tools for working with discrete probability spaces, random variables
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/probability.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/probability)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/probability.svg)](https://pkg.go.dev/goported.com/algebra/probability)
 
 Package probability provides tools for working with discrete probability
 spaces, random variables, and finite-state Markov chains using only the Go
@@ -17,11 +17,11 @@ arbitrary functions), and convolution of independent sums.
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/probability"
+import "goported.com/algebra/probability"
 ```
 
 ## Usage
@@ -164,10 +164,10 @@ post, err := probability.BayesPosterior(
 </details>
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/probability).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/probability).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

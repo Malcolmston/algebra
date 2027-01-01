@@ -2,7 +2,7 @@
 // Diophantine approximation, built entirely on the Go standard library
 // (math, math/big, sort, errors, fmt, strings).
 //
-// It is a sibling subpackage of github.com/malcolmston/algebra but does not
+// It is a sibling subpackage of goported.com/algebra but does not
 // depend on it. Everything is expressed in terms of a small set of value
 // types defined here:
 //

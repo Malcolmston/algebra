@@ -1,6 +1,6 @@
 # combin — implements combinatorics: counting, arrangements and combinatorial numbers
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/combin.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/combin)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/combin.svg)](https://pkg.go.dev/goported.com/algebra/combin)
 
 Package combin implements combinatorics: counting, arrangements and
 combinatorial numbers.
@@ -15,11 +15,11 @@ range of a machine integer) is preferable.
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/combin"
+import "goported.com/algebra/combin"
 ```
 
 ## Usage
@@ -178,10 +178,10 @@ for n := 0; n <= 6; n++ {
 | `func ZigzagNumber(n int) *big.Int` | ZigzagNumber returns the n-th Euler up/down (zigzag) number A(n): the number of alternating permutations of n elements. |
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/combin).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/combin).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

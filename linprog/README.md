@@ -1,6 +1,6 @@
 # linprog — implements linear and convex optimization in pure Go using only the standard library
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/linprog.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/linprog)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/linprog.svg)](https://pkg.go.dev/goported.com/algebra/linprog)
 
 Package linprog implements linear and convex optimization in pure Go using
 only the standard library.
@@ -14,11 +14,11 @@ cycling.
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/linprog"
+import "goported.com/algebra/linprog"
 ```
 
 ## Usage
@@ -206,10 +206,10 @@ primal 9.0000 dual 9.0000 gap 0.000000
 `ErrDimension`, `ErrNotSquare`, `ErrSingular`, `ErrUnbalanced`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/linprog).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/linprog).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

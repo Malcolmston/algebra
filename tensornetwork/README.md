@@ -1,6 +1,6 @@
 # tensornetwork — implements dense N-dimensional real tensors together with the numerical machinery
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/tensornetwork.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/tensornetwork)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/tensornetwork.svg)](https://pkg.go.dev/goported.com/algebra/tensornetwork)
 
 Package tensornetwork implements dense N-dimensional real tensors together
 with the numerical machinery of tensor decompositions and tensor networks,
@@ -18,11 +18,11 @@ results are fully reproducible.
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/tensornetwork"
+import "goported.com/algebra/tensornetwork"
 ```
 
 ## Exported surface
@@ -245,10 +245,10 @@ import "github.com/malcolmston/algebra/tensornetwork"
 </details>
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/tensornetwork).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/tensornetwork).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

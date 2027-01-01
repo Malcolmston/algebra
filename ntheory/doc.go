@@ -1,7 +1,7 @@
 // Package ntheory is a self-contained number-theory and combinatorics toolkit
 // built entirely on the Go standard library (only math and math/big).
 //
-// It is a sibling subpackage of github.com/malcolmston/algebra but does not
+// It is a sibling subpackage of goported.com/algebra but does not
 // depend on it: every routine here works directly on machine integers or on
 // arbitrary-precision math/big values.
 //

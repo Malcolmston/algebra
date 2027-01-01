@@ -1,6 +1,6 @@
 # diffalgebra — provides symbolic tools for differential algebra and linear ordinary differential
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/diffalgebra.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/diffalgebra)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/diffalgebra.svg)](https://pkg.go.dev/goported.com/algebra/diffalgebra)
 
 Package diffalgebra provides symbolic tools for differential algebra and
 linear ordinary differential equations over the rational numbers.
@@ -14,11 +14,11 @@ and formal differentiation and integration.
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/diffalgebra"
+import "goported.com/algebra/diffalgebra"
 ```
 
 ## Usage
@@ -368,10 +368,10 @@ value at x=1: 0.785398
 `ErrDivByZero`, `ErrDim`, `ErrNotSquare`, `ErrSingular`, `ErrEmpty`, `ErrDegree`, `ErrNoSolution`, `ErrNonRational`, `ErrConverge`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/diffalgebra).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/diffalgebra).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

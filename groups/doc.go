@@ -1,7 +1,7 @@
 // Package groups is a self-contained finite-group and modular-arithmetic
 // toolkit built entirely on the Go standard library.
 //
-// It is a sibling subpackage of github.com/malcolmston/algebra but does not
+// It is a sibling subpackage of goported.com/algebra but does not
 // depend on it: every routine works directly on machine integers, small
 // permutation slices, or explicit finite-group tables. All results are
 // deterministic and validated in the accompanying tests against closed-form

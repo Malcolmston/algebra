@@ -1,6 +1,6 @@
 # simplicial — implements abstract simplicial complexes and the core machinery of computational
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/simplicial.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/simplicial)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/simplicial.svg)](https://pkg.go.dev/goported.com/algebra/simplicial)
 
 Package simplicial implements abstract simplicial complexes and the core
 machinery of computational topology over the Go standard library alone.
@@ -15,11 +15,11 @@ chain complex of boundary maps
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/simplicial"
+import "goported.com/algebra/simplicial"
 ```
 
 ## Exported surface
@@ -363,10 +363,10 @@ import "github.com/malcolmston/algebra/simplicial"
 `ErrDimMismatch`, `ErrDimension`, `ErrEmptyCloud`, `ErrEmptySimplex`, `ErrNotSquare`, `ErrShape`, `ErrSingular`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/simplicial).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/simplicial).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

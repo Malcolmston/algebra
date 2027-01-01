@@ -1,6 +1,6 @@
 # galois — implements arithmetic and structure theory for finite fields GF(p^n)
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/galois.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/galois)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/galois.svg)](https://pkg.go.dev/goported.com/algebra/galois)
 
 Package galois implements arithmetic and structure theory for finite fields
 GF(p^n), built entirely on the Go standard library.
@@ -14,11 +14,11 @@ tools that make finite fields useful in coding theory and cryptography.
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/galois"
+import "goported.com/algebra/galois"
 ```
 
 ## Exported surface
@@ -242,10 +242,10 @@ import "github.com/malcolmston/algebra/galois"
 </details>
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/galois).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/galois).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

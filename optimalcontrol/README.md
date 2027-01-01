@@ -1,6 +1,6 @@
 # optimalcontrol — implements optimal control and dynamic programming algorithms using only the Go
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/optimalcontrol.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/optimalcontrol)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/optimalcontrol.svg)](https://pkg.go.dev/goported.com/algebra/optimalcontrol)
 
 Package optimalcontrol implements optimal control and dynamic programming
 algorithms using only the Go standard library.
@@ -14,11 +14,11 @@ builds the control-theoretic algorithms on top of it.
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/optimalcontrol"
+import "goported.com/algebra/optimalcontrol"
 ```
 
 ## Exported surface
@@ -308,10 +308,10 @@ import "github.com/malcolmston/algebra/optimalcontrol"
 `ErrDim`, `ErrNotConverged`, `ErrSingular`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/optimalcontrol).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/optimalcontrol).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

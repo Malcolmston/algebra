@@ -10,7 +10,7 @@ export const NODE_ACCENT = '#8cc84b';
 
 export const ALGEBRA: Lib = {
   id:"algebra", name:"algebra", icon:'<i class="fa-solid fa-square-root-variable"></i>', accent:"#34c7a8",
-  pkg:"github.com/malcolmston/algebra", node:"sympy/sympy",
+  pkg:"goported.com/algebra", node:"sympy/sympy",
   repo:"https://github.com/malcolmston/algebra", docs:"https://malcolmston.github.io/algebra/",
   tagline:"Symbolic algebra in Go.",
   blurb:"A from-scratch, standard-library-only computer-algebra system (CAS) for Go. It represents mathematical "+
@@ -45,7 +45,7 @@ print(sympy.simplify(sympy.diff(e, x)))
 # solve x^2 - 5*x + 6 = 0  ->  [2, 3]
 print(sympy.solve(x**2 - 5*x + 6, x))`,
   go_code:
-`import "github.com/malcolmston/algebra"
+`import "goported.com/algebra"
 
 x := algebra.Sym("x")
 

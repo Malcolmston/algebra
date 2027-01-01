@@ -1,6 +1,6 @@
 # gametheory — implements classical game theory: normal-form games, Nash equilibria (pure and mixed)
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/gametheory.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/gametheory)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/gametheory.svg)](https://pkg.go.dev/goported.com/algebra/gametheory)
 
 Package gametheory implements classical game theory: normal-form games, Nash
 equilibria (pure and mixed), zero-sum solutions via linear programming,
@@ -25,11 +25,11 @@ MatchingPennies, StagHunt, BattleOfTheSexes and GameOfChicken.
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/gametheory"
+import "goported.com/algebra/gametheory"
 ```
 
 ## Usage
@@ -198,10 +198,10 @@ false
 `ErrDistribution`, `ErrNilCharacteristic`, `ErrNotZeroSum`, `ErrPayoffOrder`, `ErrPlayers`, `ErrShape`, `ErrSolve`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/gametheory).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/gametheory).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

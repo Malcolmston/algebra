@@ -5,7 +5,7 @@ import (
 	"math"
 	"testing"
 
-	"github.com/malcolmston/algebra/reliability"
+	"goported.com/algebra/reliability"
 )
 
 const tol = 1e-9

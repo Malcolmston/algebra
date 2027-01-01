@@ -1,6 +1,6 @@
 # stochastic — implements stochastic processes and stochastic differential equation (SDE) simulation
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/stochastic.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/stochastic)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/stochastic.svg)](https://pkg.go.dev/goported.com/algebra/stochastic)
 
 Package stochastic implements stochastic processes and stochastic differential
 equation (SDE) simulation in pure Go.
@@ -13,11 +13,11 @@ plus categorical sampling. All draws come from a caller-supplied
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/stochastic"
+import "goported.com/algebra/stochastic"
 ```
 
 ## Exported surface
@@ -242,10 +242,10 @@ import "github.com/malcolmston/algebra/stochastic"
 </details>
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/stochastic).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/stochastic).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

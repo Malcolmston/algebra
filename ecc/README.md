@@ -1,6 +1,6 @@
 # ecc — implements elliptic-curve arithmetic in short Weierstrass form y^2 = x^3 + A*x + B
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/ecc.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/ecc)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/ecc.svg)](https://pkg.go.dev/goported.com/algebra/ecc)
 
 Package ecc implements elliptic-curve arithmetic in short Weierstrass form y^2
 = x^3 + A*x + B, both over a prime finite field GF(p) and over the field of
@@ -17,11 +17,11 @@ derivation and the ECDSA signing and verification equations over GF(p).
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/ecc"
+import "goported.com/algebra/ecc"
 ```
 
 ## Usage
@@ -152,10 +152,10 @@ true
 </details>
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/ecc).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/ecc).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

@@ -1,6 +1,6 @@
 # socialchoice — implements classical social-choice theory: ranked and cardinal voting rules
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/socialchoice.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/socialchoice)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/socialchoice.svg)](https://pkg.go.dev/goported.com/algebra/socialchoice)
 
 Package socialchoice implements classical social-choice theory: ranked and
 cardinal voting rules, pairwise/tournament analysis, and seat apportionment.
@@ -19,11 +19,11 @@ range (score), STAR, cumulative and majority-judgment voting.
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/socialchoice"
+import "goported.com/algebra/socialchoice"
 ```
 
 ## Exported surface
@@ -264,10 +264,10 @@ import "github.com/malcolmston/algebra/socialchoice"
 </details>
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/socialchoice).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/socialchoice).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

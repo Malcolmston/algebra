@@ -1,6 +1,6 @@
 # optimize — implements one-dimensional root finding and function optimization for real-valued
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/optimize.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/optimize)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/optimize.svg)](https://pkg.go.dev/goported.com/algebra/optimize)
 
 Package optimize implements one-dimensional root finding and function
 optimization for real-valued functions of a single real variable.
@@ -25,11 +25,11 @@ and bracketing predicates, and convergence helpers.
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/optimize"
+import "goported.com/algebra/optimize"
 ```
 
 ## Usage
@@ -235,10 +235,10 @@ x=[1.0000 1.0000]
 `ErrDimensionMismatch`, `ErrEmptyPoint`, `ErrInvalidInterval`, `ErrMaxIterations`, `ErrNoBracket`, `ErrNonFinite`, `ErrSingularMatrix`, `ErrZeroDerivative`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/optimize).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/optimize).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

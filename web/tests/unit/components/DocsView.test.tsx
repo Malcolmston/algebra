@@ -5,10 +5,10 @@ import type { DocIndex } from 'go-ui';
 
 // A minimal DocIndex the stubbed fetch returns for DocsApp's doc.json request.
 const DOC_INDEX: DocIndex = {
-  module: 'github.com/malcolmston/algebra',
+  module: 'goported.com/algebra',
   packages: [
     {
-      importPath: 'github.com/malcolmston/algebra',
+      importPath: 'goported.com/algebra',
       name: 'algebra',
       synopsis: 'Package algebra is a standard-library-only Go computer-algebra system.',
       doc: 'Package algebra is a standard-library-only Go computer-algebra system.',

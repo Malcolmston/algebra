@@ -1,6 +1,6 @@
 # groebner — implements exact computer algebra over sparse multivariate polynomials with rational
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/groebner.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/groebner)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/groebner.svg)](https://pkg.go.dev/goported.com/algebra/groebner)
 
 Package groebner implements exact computer algebra over sparse multivariate
 polynomials with rational coefficients (math/big.Rat).
@@ -18,11 +18,11 @@ computing Gröbner bases.
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/groebner"
+import "goported.com/algebra/groebner"
 ```
 
 ## Exported surface
@@ -261,10 +261,10 @@ import "github.com/malcolmston/algebra/groebner"
 `ErrNotZeroDimensional`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/groebner).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/groebner).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

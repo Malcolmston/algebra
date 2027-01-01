@@ -1,6 +1,6 @@
 # voronoi — implements planar computational geometry centred on the Delaunay triangulation
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/voronoi.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/voronoi)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/voronoi.svg)](https://pkg.go.dev/goported.com/algebra/voronoi)
 
 Package voronoi implements planar computational geometry centred on the
 Delaunay triangulation and its dual, the Voronoi diagram.
@@ -12,11 +12,11 @@ yield identical outputs.
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/voronoi"
+import "goported.com/algebra/voronoi"
 ```
 
 ## Exported surface
@@ -305,10 +305,10 @@ import "github.com/malcolmston/algebra/voronoi"
 `ErrCollinear`, `ErrDegenerate`, `ErrEmpty`, `ErrTooFewPoints`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/voronoi).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/voronoi).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

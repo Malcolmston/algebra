@@ -10,7 +10,7 @@ package main
 import (
 	"fmt"
 
-	alg "github.com/malcolmston/algebra"
+	alg "goported.com/algebra"
 )
 
 func main() {

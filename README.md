@@ -3,8 +3,8 @@
 [![Go Test](https://github.com/Malcolmston/algebra/actions/workflows/go-test.yml/badge.svg)](https://github.com/Malcolmston/algebra/actions/workflows/go-test.yml)
 [![Go Lint](https://github.com/Malcolmston/algebra/actions/workflows/go-lint.yml/badge.svg)](https://github.com/Malcolmston/algebra/actions/workflows/go-lint.yml)
 [![Go Vuln](https://github.com/Malcolmston/algebra/actions/workflows/go-vuln.yml/badge.svg)](https://github.com/Malcolmston/algebra/actions/workflows/go-vuln.yml)
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra.svg)](https://pkg.go.dev/github.com/malcolmston/algebra)
-[![Go Report Card](https://goreportcard.com/badge/github.com/malcolmston/algebra)](https://goreportcard.com/report/github.com/malcolmston/algebra)
+[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra.svg)](https://pkg.go.dev/goported.com/algebra)
+[![Go Report Card](https://goreportcard.com/badge/goported.com/algebra)](https://goreportcard.com/report/goported.com/algebra)
 [![Go Version](https://img.shields.io/github/go-mod/go-version/malcolmston/algebra)](go.mod)
 [![Release](https://img.shields.io/github/v/release/malcolmston/algebra?sort=semver)](https://github.com/malcolmston/algebra/releases)
 [![Last Commit](https://img.shields.io/github/last-commit/malcolmston/algebra)](https://github.com/malcolmston/algebra/commits)
@@ -35,7 +35,7 @@ compare equal with `Expr.Equal` and print identically.
 ## Installation
 
 ```sh
-go get github.com/malcolmston/algebra
+go get goported.com/algebra
 ```
 
 Requires Go 1.24 or newer. There are no third-party dependencies.
@@ -50,7 +50,7 @@ package main
 import (
 	"fmt"
 
-	"github.com/malcolmston/algebra"
+	"goported.com/algebra"
 )
 
 func main() {
@@ -71,7 +71,7 @@ package main
 import (
 	"fmt"
 
-	"github.com/malcolmston/algebra"
+	"goported.com/algebra"
 )
 
 func main() {
@@ -135,7 +135,7 @@ answer. Concretely, as reported by the core:
 
 ## Documentation
 
-- Full API reference on [pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra).
+- Full API reference on [pkg.go.dev](https://pkg.go.dev/goported.com/algebra).
 - Docs site: <https://go-malcolms-projects-18e573c3.vercel.app/lib/algebra>.
 
 ## License

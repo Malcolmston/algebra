@@ -3,7 +3,7 @@ package ntheory_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/algebra/ntheory"
+	"goported.com/algebra/ntheory"
 )
 
 func ExampleGCD() {

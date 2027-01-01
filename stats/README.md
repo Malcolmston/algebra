@@ -1,6 +1,6 @@
 # stats — small, dependency-free statistics and probability toolkit written entirely with the Go
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/stats.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/stats)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/stats.svg)](https://pkg.go.dev/goported.com/algebra/stats)
 
 Package stats is a small, dependency-free statistics and probability toolkit
 written entirely with the Go standard library (only math and sort). It
@@ -12,11 +12,11 @@ The package is organised into four groups.
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/stats"
+import "goported.com/algebra/stats"
 ```
 
 ## Usage
@@ -407,10 +407,10 @@ PMF(2)=0.3125 mean=2.5 var=1.25
 </details>
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/stats).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/stats).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

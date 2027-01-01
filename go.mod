@@ -1,3 +1,3 @@
-module github.com/malcolmston/algebra
+module goported.com/algebra
 
 go 1.24

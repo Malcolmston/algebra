@@ -1,6 +1,6 @@
 # geodesy — implements geodetic computations and map projections on the WGS-84 reference ellipsoid
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/geodesy.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/geodesy)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/geodesy.svg)](https://pkg.go.dev/goported.com/algebra/geodesy)
 
 Package geodesy implements geodetic computations and map projections on the
 WGS-84 reference ellipsoid (and other configurable ellipsoids) using only the
@@ -24,11 +24,11 @@ degrees-minutes-seconds (DMS) parsing and formatting.
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/geodesy"
+import "goported.com/algebra/geodesy"
 ```
 
 ## Exported surface
@@ -315,10 +315,10 @@ import "github.com/malcolmston/algebra/geodesy"
 `ErrNoConvergence`, `ErrInvalidCoordinate`, `ErrInvalidMGRS`, `ErrInvalidUTM`, `ErrPolarRegion`, `WGS84`, `GRS80`, `Airy1830`, `International1924`, `Clarke1866`, `Bessel1841`, `SphereWGS84`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/geodesy).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/geodesy).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

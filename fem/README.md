@@ -1,6 +1,6 @@
 # fem — implements the finite element method (FEM) for elliptic boundary value problems in one
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/fem.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/fem)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/fem.svg)](https://pkg.go.dev/goported.com/algebra/fem)
 
 Package fem implements the finite element method (FEM) for elliptic boundary
 value problems in one and two spatial dimensions.
@@ -19,11 +19,11 @@ elasticity. - L2 and H1 (semi)norms and the corresponding error estimators.
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/fem"
+import "goported.com/algebra/fem"
 ```
 
 ## Exported surface
@@ -306,10 +306,10 @@ import "github.com/malcolmston/algebra/fem"
 `ErrNotConverged`, `ErrSingular`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/fem).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/fem).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

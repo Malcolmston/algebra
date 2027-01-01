@@ -3,7 +3,7 @@ package contfrac_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/algebra/contfrac"
+	"goported.com/algebra/contfrac"
 )
 
 func ExampleFromRational() {

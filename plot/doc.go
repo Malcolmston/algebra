@@ -2,7 +2,7 @@
 // natively in pure Go using only the standard library (image, image/png,
 // image/color) plus an in-package SVG string writer. It has no third-party
 // dependencies. The only non-standard package it touches is the parent
-// [github.com/malcolmston/algebra] package, and only in [Axes.PlotExpr], which
+// [goported.com/algebra] package, and only in [Axes.PlotExpr], which
 // samples a parsed symbolic expression.
 //
 // # Model

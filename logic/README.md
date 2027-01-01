@@ -1,6 +1,6 @@
 # logic — implements propositional logic and Boolean algebra using only the Go standard library
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/logic.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/logic)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/logic.svg)](https://pkg.go.dev/goported.com/algebra/logic)
 
 Package logic implements propositional logic and Boolean algebra using only
 the Go standard library.
@@ -29,11 +29,11 @@ the Gray-code helpers `GrayCode`, `GrayEncode` and `GrayDecode`, the
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/logic"
+import "goported.com/algebra/logic"
 ```
 
 ## Usage
@@ -240,10 +240,10 @@ true true true
 </details>
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/logic).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/logic).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

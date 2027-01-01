@@ -1,6 +1,6 @@
 # gaussproc — provides a self-contained toolkit for Gaussian process (GP) modelling
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/gaussproc.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/gaussproc)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/gaussproc.svg)](https://pkg.go.dev/goported.com/algebra/gaussproc)
 
 Package gaussproc provides a self-contained toolkit for Gaussian process (GP)
 modelling, kernel methods and the small amount of numerical linear algebra
@@ -21,11 +21,11 @@ scaling (`Scale`, `ScaledKernel`); arbitrary functions become kernels via
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/gaussproc"
+import "goported.com/algebra/gaussproc"
 ```
 
 ## Exported surface
@@ -379,10 +379,10 @@ import "github.com/malcolmston/algebra/gaussproc"
 `ErrDimensionMismatch`, `ErrEmpty`, `ErrNoKernel`, `ErrNonFinite`, `ErrNotPositiveDefinite`, `ErrSingular`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/gaussproc).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/gaussproc).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

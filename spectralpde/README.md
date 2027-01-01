@@ -1,6 +1,6 @@
 # spectralpde — implements spectral methods for the numerical solution of differential equations
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/spectralpde.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/spectralpde)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/spectralpde.svg)](https://pkg.go.dev/goported.com/algebra/spectralpde)
 
 Package spectralpde implements spectral methods for the numerical solution of
 differential equations.
@@ -15,11 +15,11 @@ dimensions.
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/spectralpde"
+import "goported.com/algebra/spectralpde"
 ```
 
 ## Exported surface
@@ -219,10 +219,10 @@ import "github.com/malcolmston/algebra/spectralpde"
 `ErrDimensionMismatch`, `ErrInvalidArgument`, `ErrSingularMatrix`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/spectralpde).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/spectralpde).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

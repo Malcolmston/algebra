@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"math"
 
-	"github.com/malcolmston/algebra"
+	"goported.com/algebra"
 )
 
 // NormInfinity is the p selector passed to [Matrix.CondP] to request the

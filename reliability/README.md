@@ -1,6 +1,6 @@
 # reliability — provides reliability engineering and survival-analysis primitives built entirely
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/reliability.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/reliability)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/reliability.svg)](https://pkg.go.dev/goported.com/algebra/reliability)
 
 Package reliability provides reliability engineering and survival-analysis
 primitives built entirely on the Go standard library.
@@ -10,11 +10,11 @@ The package covers four broad areas.
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/reliability"
+import "goported.com/algebra/reliability"
 ```
 
 ## Usage
@@ -246,10 +246,10 @@ downtime/year  = 86.732673 h
 </details>
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/reliability).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/reliability).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

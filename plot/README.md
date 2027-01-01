@@ -1,12 +1,12 @@
 # plot — small, Matplotlib-shaped plotting library that renders natively in pure Go using only
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/plot.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/plot)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/plot.svg)](https://pkg.go.dev/goported.com/algebra/plot)
 
 Package plot is a small, Matplotlib-shaped plotting library that renders
 natively in pure Go using only the standard library (image, image/png,
 image/color) plus an in-package SVG string writer. It has no third-party
 dependencies. The only non-standard package it touches is the parent
-`github.com/malcolmston/algebra` package, and only in `Axes.PlotExpr`, which
+`goported.com/algebra` package, and only in `Axes.PlotExpr`, which
 samples a parsed symbolic expression.
 
 The API mirrors Matplotlib's Figure/Axes structure. A `Figure` is a fixed
@@ -17,11 +17,11 @@ obtain its axes with `Figure.Axes`, add series, then render.
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/plot"
+import "goported.com/algebra/plot"
 ```
 
 ## Usage
@@ -106,10 +106,10 @@ x squared 4 4
 `Blue`, `Orange`, `Green`, `Red`, `Purple`, `Brown`, `Pink`, `Gray`, `Olive`, `Cyan`, `Black`, `White`, `LightGray`, `DefaultColors`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/plot).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/plot).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

@@ -1,22 +1,22 @@
 # ntheory — self-contained number-theory and combinatorics toolkit built entirely on the Go
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/ntheory.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/ntheory)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/ntheory.svg)](https://pkg.go.dev/goported.com/algebra/ntheory)
 
 Package ntheory is a self-contained number-theory and combinatorics toolkit
 built entirely on the Go standard library (only math and math/big).
 
-It is a sibling subpackage of github.com/malcolmston/algebra but does not
+It is a sibling subpackage of goported.com/algebra but does not
 depend on it: every routine here works directly on machine integers or on
 arbitrary-precision math/big values.
 
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/ntheory"
+import "goported.com/algebra/ntheory"
 ```
 
 ## Usage
@@ -193,10 +193,10 @@ gcd=2, 240*-9 + 46*47 = 2
 </details>
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/ntheory).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/ntheory).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

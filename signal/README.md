@@ -1,6 +1,6 @@
 # signal — small, dependency-free digital-signal-processing toolkit written entirely with the Go
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/signal.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/signal)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/signal.svg)](https://pkg.go.dev/goported.com/algebra/signal)
 
 Package signal is a small, dependency-free digital-signal-processing toolkit
 written entirely with the Go standard library (only the math package). It
@@ -12,11 +12,11 @@ The package is organised into the following groups.
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/signal"
+import "goported.com/algebra/signal"
 ```
 
 ## Exported surface
@@ -123,10 +123,10 @@ import "github.com/malcolmston/algebra/signal"
 </details>
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/signal).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/signal).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

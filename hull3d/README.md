@@ -1,6 +1,6 @@
 # hull3d — implements three-dimensional computational geometry over float64 coordinates using only
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/hull3d.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/hull3d)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/hull3d.svg)](https://pkg.go.dev/goported.com/algebra/hull3d)
 
 Package hull3d implements three-dimensional computational geometry over
 float64 coordinates using only the Go standard library.
@@ -23,11 +23,11 @@ supporting and separating planes.
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/hull3d"
+import "goported.com/algebra/hull3d"
 ```
 
 ## Exported surface
@@ -383,10 +383,10 @@ import "github.com/malcolmston/algebra/hull3d"
 </details>
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/hull3d).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/hull3d).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

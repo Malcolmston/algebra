@@ -1,6 +1,6 @@
 package matrix
 
-import "github.com/malcolmston/algebra"
+import "goported.com/algebra"
 
 // isZeroExpr reports whether e simplifies to the integer 0.
 func isZeroExpr(e algebra.Expr) bool { return simp(e).Equal(zero()) }

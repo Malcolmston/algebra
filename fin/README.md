@@ -1,6 +1,6 @@
 # fin — small, dependency-free financial mathematics toolkit written entirely with the Go
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/fin.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/fin)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/fin.svg)](https://pkg.go.dev/goported.com/algebra/fin)
 
 Package fin is a small, dependency-free financial mathematics toolkit written
 entirely with the Go standard library (only the math package). It is
@@ -13,11 +13,11 @@ The package is organised into five groups.
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/fin"
+import "goported.com/algebra/fin"
 ```
 
 ## Exported surface
@@ -118,10 +118,10 @@ import "github.com/malcolmston/algebra/fin"
 </details>
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/fin).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/fin).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

@@ -1,6 +1,6 @@
 # graphspectral — implements spectral graph theory using only the Go standard library
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/graphspectral.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/graphspectral)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/graphspectral.svg)](https://pkg.go.dev/goported.com/algebra/graphspectral)
 
 Package graphspectral implements spectral graph theory using only the Go
 standard library.
@@ -19,11 +19,11 @@ regularity and density.
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/graphspectral"
+import "goported.com/algebra/graphspectral"
 ```
 
 ## Exported surface
@@ -232,10 +232,10 @@ import "github.com/malcolmston/algebra/graphspectral"
 `ErrDimensionMismatch`, `ErrNotSquare`, `ErrNotSymmetric`, `ErrSingular`, `ErrEmpty`, `ErrOutOfRange`, `ErrInvalidArgument`, `ErrNotConnected`, `ErrNoConvergence`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/graphspectral).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/graphspectral).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

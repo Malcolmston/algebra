@@ -3,7 +3,7 @@ package stats_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/algebra/stats"
+	"goported.com/algebra/stats"
 )
 
 func ExampleMean() {

@@ -3,7 +3,7 @@ package physics_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/algebra/physics"
+	"goported.com/algebra/physics"
 )
 
 func ExampleConvert() {

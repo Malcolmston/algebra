@@ -1,6 +1,6 @@
 # approxtheory — implements the core tools of classical approximation theory using nothing but the Go
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/approxtheory.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/approxtheory)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/approxtheory.svg)](https://pkg.go.dev/goported.com/algebra/approxtheory)
 
 Package approxtheory implements the core tools of classical approximation
 theory using nothing but the Go standard library.
@@ -13,11 +13,11 @@ finding the real roots on an interval and doing ordinary arithmetic on series.
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/approxtheory"
+import "goported.com/algebra/approxtheory"
 ```
 
 ## Exported surface
@@ -252,10 +252,10 @@ import "github.com/malcolmston/algebra/approxtheory"
 `ErrDimensionMismatch`, `ErrEmptyInput`, `ErrSingular`, `ErrZeroDivisor`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/approxtheory).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/approxtheory).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

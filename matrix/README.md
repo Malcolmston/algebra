@@ -1,9 +1,9 @@
 # matrix — provides exact symbolic and numeric linear algebra built on top
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/matrix.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/matrix)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/matrix.svg)](https://pkg.go.dev/goported.com/algebra/matrix)
 
 Package matrix provides exact symbolic and numeric linear algebra built on top
-of the github.com/malcolmston/algebra expression engine.
+of the goported.com/algebra expression engine.
 
 Every entry of a `Matrix` (and every component of a `Vector`) is an
 algebra.Expr, so a matrix can hold arbitrary-precision integers, exact
@@ -16,11 +16,11 @@ floating-point approximations.
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/matrix"
+import "goported.com/algebra/matrix"
 ```
 
 ## Usage
@@ -195,10 +195,10 @@ m := matrix.FromInts([][]int64{{2, 0}, {0, 3}})
 `ErrDimension`, `ErrNotSquare`, `ErrSingular`, `ErrInconsistent`, `ErrUnderdetermined`, `ErrUnsupported`, `ErrNotPositiveDefinite`, `Lambda`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/matrix).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/matrix).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

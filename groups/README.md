@@ -1,11 +1,11 @@
 # groups — self-contained finite-group and modular-arithmetic toolkit built entirely on the Go
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/groups.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/groups)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/groups.svg)](https://pkg.go.dev/goported.com/algebra/groups)
 
 Package groups is a self-contained finite-group and modular-arithmetic toolkit
 built entirely on the Go standard library.
 
-It is a sibling subpackage of github.com/malcolmston/algebra but does not
+It is a sibling subpackage of goported.com/algebra but does not
 depend on it: every routine works directly on machine integers, small
 permutation slices, or explicit finite-group tables. All results are
 deterministic and validated in the accompanying tests against closed-form
@@ -14,11 +14,11 @@ reference values.
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/groups"
+import "goported.com/algebra/groups"
 ```
 
 ## Usage
@@ -195,10 +195,10 @@ false
 </details>
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/groups).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/groups).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

@@ -1,6 +1,6 @@
 # matroids — implements matroid theory and matroid-optimization algorithms using only the Go
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/matroids.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/matroids)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/matroids.svg)](https://pkg.go.dev/goported.com/algebra/matroids)
 
 Package matroids implements matroid theory and matroid-optimization algorithms
 using only the Go standard library.
@@ -19,11 +19,11 @@ uniformly across every matroid representation.
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/matroids"
+import "goported.com/algebra/matroids"
 ```
 
 ## Exported surface
@@ -316,10 +316,10 @@ import "github.com/malcolmston/algebra/matroids"
 `ErrDimensionMismatch`, `ErrInvalidElement`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/matroids).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/matroids).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

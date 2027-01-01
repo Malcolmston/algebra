@@ -4,7 +4,7 @@ import (
 	"math"
 	"strings"
 
-	"github.com/malcolmston/algebra"
+	"goported.com/algebra"
 )
 
 // Vector is a one-dimensional slice of algebra.Expr components. In matrix

@@ -1,6 +1,6 @@
 # chaos — implements tools for the study of chaos and nonlinear dynamics using only the Go
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/chaos.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/chaos)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/chaos.svg)](https://pkg.go.dev/goported.com/algebra/chaos)
 
 Package chaos implements tools for the study of chaos and nonlinear dynamics
 using only the Go standard library.
@@ -13,11 +13,11 @@ with fixed-step Runge-Kutta schemes.
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/chaos"
+import "goported.com/algebra/chaos"
 ```
 
 ## Exported surface
@@ -297,10 +297,10 @@ import "github.com/malcolmston/algebra/chaos"
 `ErrDimensionMismatch`, `ErrEmpty`, `ErrNonSquare`, `ErrSingular`, `ErrNoConvergence`, `ErrBadParameter`, `ErrNoCrossing`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/chaos).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/chaos).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

@@ -1,6 +1,6 @@
 # projectivegeom — implements projective and inversive geometry in the real projective plane RP^2 and real
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/projectivegeom.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/projectivegeom)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/projectivegeom.svg)](https://pkg.go.dev/goported.com/algebra/projectivegeom)
 
 Package projectivegeom implements projective and inversive geometry in the
 real projective plane RP^2 and real projective space RP^3.
@@ -15,11 +15,11 @@ swapping the two roles.
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/projectivegeom"
+import "goported.com/algebra/projectivegeom"
 ```
 
 ## Exported surface
@@ -422,10 +422,10 @@ import "github.com/malcolmston/algebra/projectivegeom"
 `ErrAtInfinity`, `ErrConfiguration`, `ErrDegenerate`, `ErrNotCollinear`, `ErrNotOnConic`, `ErrSingular`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/projectivegeom).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/projectivegeom).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

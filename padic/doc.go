@@ -2,7 +2,7 @@
 // arithmetic, built entirely on the Go standard library (math, math/big,
 // math/rand, sort, errors, fmt, strings).
 //
-// It is a sibling subpackage of github.com/malcolmston/algebra but does not
+// It is a sibling subpackage of goported.com/algebra but does not
 // depend on it. Every value is expressed in terms of the type [Padic], a
 // p-adic number carried to a finite, tracked precision.
 //

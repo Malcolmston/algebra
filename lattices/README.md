@@ -1,6 +1,6 @@
 # lattices — implements algorithms for integer and real lattices
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/lattices.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/lattices)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/lattices.svg)](https://pkg.go.dev/goported.com/algebra/lattices)
 
 Package lattices implements algorithms for integer and real lattices.
 
@@ -15,11 +15,11 @@ Minkowski and Hermite bounds and successive-minima estimates. - The dual
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/lattices"
+import "goported.com/algebra/lattices"
 ```
 
 ## Exported surface
@@ -293,10 +293,10 @@ import "github.com/malcolmston/algebra/lattices"
 `ErrBadParameter`, `ErrDimMismatch`, `ErrEmpty`, `ErrNoSolution`, `ErrNotFullRank`, `ErrNotSquare`, `ErrRankMismatch`, `ErrSingular`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/lattices).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/lattices).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

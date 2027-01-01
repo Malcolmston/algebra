@@ -3,8 +3,8 @@ package matrix_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/algebra"
-	"github.com/malcolmston/algebra/matrix"
+	"goported.com/algebra"
+	"goported.com/algebra/matrix"
 )
 
 func ExampleIdentity() {

@@ -1,6 +1,6 @@
 package matrix
 
-import "github.com/malcolmston/algebra"
+import "goported.com/algebra"
 
 // Add returns the entrywise sum m+n, each entry simplified. It returns
 // [ErrDimension] if the shapes differ.

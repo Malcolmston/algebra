@@ -1,6 +1,6 @@
 # designs — implements combinatorial designs and finite geometry
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/designs.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/designs)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/designs.svg)](https://pkg.go.dev/goported.com/algebra/designs)
 
 Package designs implements combinatorial designs and finite geometry.
 
@@ -26,11 +26,11 @@ order with full incidence, joins, meets and parallel classes.
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/designs"
+import "goported.com/algebra/designs"
 ```
 
 ## Usage
@@ -336,10 +336,10 @@ primitive element 2 has order 7
 </details>
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/designs).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/designs).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

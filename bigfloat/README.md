@@ -1,6 +1,6 @@
 # bigfloat — implements arbitrary-precision real analysis on top of math/big.Float
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/bigfloat.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/bigfloat)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/bigfloat.svg)](https://pkg.go.dev/goported.com/algebra/bigfloat)
 
 Package bigfloat implements arbitrary-precision real analysis on top of
 math/big.Float.
@@ -16,11 +16,11 @@ rounded down to the requested precision.
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/bigfloat"
+import "goported.com/algebra/bigfloat"
 ```
 
 ## Usage
@@ -208,10 +208,10 @@ k, err := bf.EllipticK(bf.Zero(128), 128)
 `ErrDomain`, `ErrNegative`, `ErrPole`, `ErrParse`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/bigfloat).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/bigfloat).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.

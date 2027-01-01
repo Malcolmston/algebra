@@ -1,5 +1,5 @@
 // Package matrix provides exact symbolic and numeric linear algebra built on
-// top of the github.com/malcolmston/algebra expression engine.
+// top of the goported.com/algebra expression engine.
 //
 // Every entry of a [Matrix] (and every component of a [Vector]) is an
 // algebra.Expr, so a matrix can hold arbitrary-precision integers, exact

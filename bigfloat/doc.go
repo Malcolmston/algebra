@@ -29,6 +29,6 @@
 // argument outside [-1, 1]) return an error rather than panicking; total
 // functions return a *big.Float directly.
 //
-// The package is a self-contained sibling of github.com/malcolmston/algebra and
+// The package is a self-contained sibling of goported.com/algebra and
 // does not depend on the parent module.
 package bigfloat

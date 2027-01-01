@@ -1,22 +1,22 @@
 # analyticnt — self-contained analytic number theory toolkit built entirely on the Go standard library
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/malcolmston/algebra/analyticnt.svg)](https://pkg.go.dev/github.com/malcolmston/algebra/analyticnt)
+[![Go Reference](https://pkg.go.dev/badge/goported.com/algebra/analyticnt.svg)](https://pkg.go.dev/goported.com/algebra/analyticnt)
 
 Package analyticnt is a self-contained analytic number theory toolkit built
 entirely on the Go standard library.
 
-It is a sibling subpackage of github.com/malcolmston/algebra but does not
+It is a sibling subpackage of goported.com/algebra but does not
 depend on it. Everything here is implemented directly on machine floats,
 integers, and math/big / math/cmplx values.
 
 ## Install
 
 ```sh
-go get github.com/malcolmston/algebra@v0.8.0
+go get goported.com/algebra@v0.9.0
 ```
 
 ```go
-import "github.com/malcolmston/algebra/analyticnt"
+import "goported.com/algebra/analyticnt"
 ```
 
 ## Usage
@@ -219,10 +219,10 @@ fmt.Println(ant.MobiusMu(30), ant.MobiusMu(12))
 `ErrNonPositive`
 
 Full signatures, doc comments and every runnable example are on
-[pkg.go.dev](https://pkg.go.dev/github.com/malcolmston/algebra/analyticnt).
+[pkg.go.dev](https://pkg.go.dev/goported.com/algebra/analyticnt).
 
 ## License
 
-MIT, as part of [`github.com/malcolmston/algebra`](..).
+MIT, as part of [`goported.com/algebra`](..).
 An independent re-implementation, not affiliated with or endorsed by the
 original project.
